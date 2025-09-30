@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coupon Offers</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f1f3f6;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .coupon {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .coupon:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .coupon::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 8px;
+      background: linear-gradient(to bottom, #ff6f00, #ff8f00);
+    }
+
+    .coupon-content {
+      padding: 20px;
+    }
+
+    .coupon-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .coupon-desc {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .coupon-code {
+      background-color: #2874f0;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+
+    .coupon:hover .coupon-code {
+      background-color: #1a5fd0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="coupon">
+    <div class="coupon-content">
+      <div class="coupon-title">₹200 OFF</div>
+      <div class="coupon-desc">On orders above ₹999. Valid till Oct 15.</div>
+      <div class="coupon-code">USE CODE: SAVE200</div>
+    </div>
+  </div>
+
+  <div class="coupon">
+    <div class="coupon-content">
+      <div class="coupon-title">Buy 1 Get 1 Free</div>
+      <div class="coupon-desc">Applicable on fashion category. Limited time!</div>
+      <div class="coupon-code">USE CODE: BOGO</div>
+    </div>
+  </div>
+
+  <div class="coupon">
+    <div class="coupon-content">
+      <div class="coupon-title">Flat 25% OFF</div>
+      <div class="coupon-desc">On electronics. No minimum order value.</div>
+      <div class="coupon-code">USE CODE: TECH25</div>
+    </div>
+  </div>
+
+</body>
+</html>

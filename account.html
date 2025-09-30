@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - Flipkart Style</title>
+    <style>
+        /* Internal CSS Start */
+
+        /* Global Reset and Utilities */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f1f3f6; /* Light gray background */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 15px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap; /* Allows sections to stack on mobile */
+        }
+
+        /* Sidebar/Navigation Styling */
+        .sidebar {
+            flex: 0 0 250px; /* Desktop: Fixed width */
+            background-color: #ffffff;
+            border-radius: 2px;
+            box-shadow: 0 1px 2px 0 rgba(0,0,0,.1);
+            padding: 15px 0;
+        }
+        .user-info {
+            padding: 15px 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .user-info h3 {
+            margin: 0 0 5px 0;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .user-info p {
+            margin: 0;
+            font-size: 14px;
+            color: #878787;
+        }
+        .nav-link {
+            display: block;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            font-weight: 500;
+            border-left: 3px solid transparent;
+            transition: all 0.2s ease;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #2874f0; /* Flipkart Blue */
+            border-left-color: #2874f0;
+            background-color: #f7f9fd;
+        }
+        .nav-icon {
+            margin-right: 10px;
+        }
+
+        /* Main Content Styling */
+        .content {
+            flex: 1; /* Takes up the remaining space */
+            background-color: #ffffff;
+            border-radius: 2px;
+            box-shadow: 0 1px 2px 0 rgba(0,0,0,.1);
+            padding: 20px;
+        }
+        .content-header {
+            border-bottom: 1px solid #f0f0f0;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .content-header h2 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 500;
+            color: #212121;
+        }
+
+        /* Responsive Design (Mobile View) */
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px auto;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .sidebar {
+                flex: 1 1 100%; /* Mobile: Full width */
+                padding: 0;
+            }
+            .sidebar-menu {
+                display: flex;
+                overflow-x: auto; /* Scrollable menu on mobile */
+                white-space: nowrap;
+                padding: 0 10px;
+                border-bottom: 1px solid #f0f0f0;
+            }
+            .nav-link {
+                flex-shrink: 0; /* Prevents links from shrinking */
+                padding: 10px 15px;
+                border-left: none;
+                border-bottom: 3px solid transparent;
+            }
+             .nav-link:hover, .nav-link.active {
+                border-left-color: transparent;
+                border-bottom-color: #2874f0;
+                background-color: #f1f3f6; /* Lighter background hover */
+            }
+            .user-info {
+                display: none; /* Hide detailed user info on small screens */
+            }
+            .content {
+                padding: 15px;
+                flex: 1 1 100%;
+            }
+            .content-header h2 {
+                font-size: 18px;
+            }
+        }
+        /* Internal CSS End */
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="user-info">
+                <p>Hello,</p>
+                <h3 style="color: #212121;">Sarvesh</h3> </div>
+            
+            <div class="sidebar-menu">
+                <a href="#" class="nav-link active">
+                    <span class="nav-icon">🏠</span> My Orders
+                </a>
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">👤</span> Profile Information
+                </a>
+                <a href="#" class="nav-link">
+                    <span class="nav-icon">💳</span> Manage Addresses
+                </a>
+                <a href="coupon.html" class="nav-link">
+                    <span class="nav-icon">🎁</span> Coupons
+                </a>
+                <a href="wishlist.html" class="nav-link">
+                    <span class="nav-icon">🌟</span> Wishlist
+                </a>
+                <a href="home1.html" class="nav-link">
+                    <span class="nav-icon">⏏️</span> Logout
+                </a>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="content-header">
+                <h2>My Orders</h2>
+            </div>
+            
+            <div style="padding: 20px; border: 1px solid #e0e0e0; border-radius: 4px; margin-bottom: 15px;">
+                <h3 style="margin-top: 0; font-size: 16px;">Order ID: OD123456789</h3>
+                <p>Status: **Delivered** on Sep 25, 2025</p>
+                <p style="color: #388e3c; font-weight: bold;">Total: ₹1,499</p>
+                <button style="background-color: #2874f0; color: white; padding: 10px 15px; border: none; border-radius: 2px; cursor: pointer; font-size: 14px;">View Details</button>
+            </div>
+
+            <div style="padding: 20px; border: 1px solid #e0e0e0; border-radius: 4px;">
+                <h3 style="margin-top: 0; font-size: 16px;">Order ID: OD987654321</h3>
+                <p>Status: **Shipped** - Expected by Oct 2, 2025</p>
+                <p style="color: #fbc02d; font-weight: bold;">Total: ₹4,500</p>
+                <button style="background-color: #2874f0; color: white; padding: 10px 15px; border: none; border-radius: 2px; cursor: pointer; font-size: 14px;">Track Order</button>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
